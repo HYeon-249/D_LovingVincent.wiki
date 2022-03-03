@@ -2,7 +2,7 @@
 
 ### MAIN PAGE
  * 영화 소개글
- * [영화 티저](https://www.youtube.com/watch?v=CGzKnyhYDQI)
+ * [영화 티저](https://www.youtube.com/watch?v=bRDSTw6mNwY&t=2s)
  * 영화 줄거리
  * [참고 글](https://docs.google.com/document/d/1dfVHsCbNMxqtSJB2LXwI0A13mt71-JSaYOwgLoUJjh8/edit)
 
